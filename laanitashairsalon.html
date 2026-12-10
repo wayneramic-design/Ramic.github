@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f2eb">
+<meta name="description" content="LaAnitas Hair Salon in Northcliff, Randburg. Blonde transformations, highlights, colour correction, Brazilian treatments and human hair extensions. Book online.">
+<title>LaAnitas Hair Salon | Blonde & Extension Specialist</title>
+<style>
+:root{--cream:#f7f2eb;--paper:#fffdf9;--ink:#211d1a;--muted:#746b62;--gold:#b18a50;--gold-light:#dfc69d;--line:#e8dfd3;--dark:#24201d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font-family:Georgia,"Times New Roman",serif;background:var(--cream);color:var(--ink);line-height:1.65}
+button,a{font:inherit}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.topline{height:4px;background:linear-gradient(90deg,#8b6636,#e4cfaa,#8b6636)}
+header{position:sticky;top:0;z-index:50;background:rgba(247,242,235,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:1.35rem;letter-spacing:.04em;font-weight:bold;line-height:1.1}
+.brand small{display:block;font:.58rem Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-top:5px}
+.navlinks{display:flex;gap:24px;align-items:center;font:.78rem Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.navlinks a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border:1px solid var(--gold);background:var(--gold);color:white;font:bold .75rem Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;transition:.25s;border-radius:2px}
+.btn:hover{background:var(--dark);border-color:var(--dark);transform:translateY(-2px)}
+.btn.outline{background:transparent;color:var(--ink)}
+.btn.outline:hover{background:var(--dark);color:white}
+.menu-toggle{display:none;background:none;border:0;font-size:1.7rem;color:var(--ink);cursor:pointer}
+.hero{min-height:650px;display:grid;grid-template-columns:1.02fr .98fr;max-width:1440px;margin:auto;background:#eae0d3}
+.hero-copy{padding:95px clamp(28px,7vw,110px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.eyebrow{font:.7rem Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:bold}
+.hero h1{font-size:clamp(3rem,6vw,5.5rem);line-height:.98;font-weight:normal;margin:22px 0}
+.hero h1 em{color:#987344;font-style:italic}
+.hero p{max-width:470px;color:#62584f;font-size:1.08rem;margin-bottom:28px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-photo{min-height:520px;background:linear-gradient(0deg,rgba(35,27,20,.12),rgba(35,27,20,.02)),url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1400&q=85') center/cover}
+.hero-note{margin-top:28px;font:.75rem Arial,sans-serif;color:#6e6256;letter-spacing:.04em}
+.section{padding:90px 22px}
+.container{max-width:1120px;margin:auto}
+.section-head{text-align:center;max-width:690px;margin:0 auto 46px}
+.section-head h2{font-size:clamp(2.2rem,4vw,3.3rem);font-weight:normal;line-height:1.1;margin:12px 0}
+.section-head p{color:var(--muted);font-size:1rem}
+.intro{background:var(--paper)}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.intro-image{height:430px;background:url('https://images.unsplash.com/photo-1560869713-da86a9ecb3f5?auto=format&fit=crop&w=1100&q=85') center/cover}
+.intro-copy h2{font-size:clamp(2.2rem,4vw,3.2rem);font-weight:normal;line-height:1.12;margin:14px 0 20px}
+.intro-copy p{color:var(--muted);margin-bottom:15px}
+.signature{color:var(--gold);font-style:italic;font-size:1.5rem;margin-top:22px}
+.services{background:var(--cream)}
+.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.service-card{background:var(--paper);border:1px solid var(--line);padding:25px}
+.service-card h3{font-size:1.35rem;font-weight:normal;margin-bottom:14px;color:#8c693e}
+.price-list{list-style:none}
+.price-list li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed #ded4c7;font:.88rem Arial,sans-serif}
+.price-list li:last-child{border-bottom:0}
+.price-list strong{white-space:nowrap;color:#3b3025}
+.note{font:.78rem Arial,sans-serif;color:var(--muted);margin-top:13px}
+.specials{background:var(--dark);color:#fff}
+.specials .section-head p{color:#c9bfb4}
+.special-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.special-card{padding:30px 25px;border:1px solid #806744;background:linear-gradient(145deg,#302a24,#211d1a);text-align:center;position:relative;overflow:hidden}
+.special-card:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#8b6636,#e5c99a,#8b6636)}
+.special-card h3{font-weight:normal;font-size:1.25rem;min-height:64px}
+.special-card .price{font-size:2.2rem;color:#e4c89b;margin:14px 0}
+.special-card p{font:.75rem Arial,sans-serif;color:#c9bfb4}
+.limited{display:inline-block;margin-top:22px;border:1px solid #9c7b4e;padding:7px 13px;color:#e4c89b;font:.65rem Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+..gallery{background:var(--paper)}
+.gallery-grid{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:16px;
+}
+.gallery-item{
+ height:auto;
+ overflow:hidden;
+ background:#fffdf9;
+ border:1px solid var(--line);
+}
+.gallery-item img{
+ width:100%;
+ height:260px;
+ object-fit:cover;
+ display:block;
+ transition:transform .7s;
+}
+.gallery-item:hover img{
+ transform:scale(1.05);
+}
+.gallery-caption{
+ padding:12px 10px;
+ text-align:center;
+ color:#8c693e;
+ font:bold .82rem Arial,sans-serif;
+ letter-spacing:.04em;
+}
+.reviews{background:var(--cream)}
+.rating{text-align:center;margin:-12px 0 35px}
+.rating .stars{color:#b38a4c;font-size:1.35rem;letter-spacing:.12em}
+.rating strong{font-size:1.3rem;margin:0 7px}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.review{background:var(--paper);border:1px solid var(--line);padding:24px}
+.review .stars{color:#b38a4c;letter-spacing:.1em}
+.review p{font-size:.98rem;color:#5f574f;margin:13px 0 18px}
+.review strong{font:bold .78rem Arial,sans-serif;letter-spacing:.04em}
+.review small{display:block;color:var(--muted);font:.7rem Arial,sans-serif;margin-top:3px}
+.info-strip{background:#e9dfd2;padding:35px 22px}
+.info-grid{max-width:1120px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.info-item{text-align:center}
+.info-item .ico{font-size:1.5rem;color:#987344}
+.info-item h3{font-size:1rem;font-weight:normal;margin:5px 0}
+.info-item p{font:.78rem Arial,sans-serif;color:#6b6259}
+.contact{background:var(--paper)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:start}
+.contact h3{font-size:1.55rem;font-weight:normal;margin-bottom:15px}
+.contact p{color:var(--muted);margin:8px 0}
+.contact a.text-link{color:#967143;text-decoration:underline;text-underline-offset:3px}
+.hours{width:100%;border-collapse:collapse;margin-top:10px;font:.88rem Arial,sans-serif}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;color:#62584f}
+.map{width:100%;height:330px;border:0;background:#eee;margin-top:12px}
+.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+footer{background:#211d1a;color:#e9e0d5;text-align:center;padding:35px 20px}
+footer .brand{font-size:1.2rem}
+footer p{font:.72rem Arial,sans-serif;color:#bdb1a3;margin-top:12px}
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:60;background:#218c55;color:white;padding:13px 18px;border-radius:40px;box-shadow:0 5px 20px #0003;font:bold .78rem Arial,sans-serif}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:850px){
+ .navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);padding:20px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}
+ .navlinks.open{display:flex}.menu-toggle{display:block}.nav>.btn{display:none}
+ .hero{grid-template-columns:1fr}.hero-copy{padding:75px 28px}.hero-photo{min-height:390px}
+ .intro-grid,.contact-grid{grid-template-columns:1fr}.intro-image{height:340px}
+ .special-grid{grid-template-columns:1fr}.review-grid{grid-template-columns:repeat(2,1fr)}
+ .info-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+ .section{padding:68px 17px}.service-grid{grid-template-columns:1fr}.review-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:repeat(2,1fr);gap:8px}.gallery-item{height:190px}
+ .gallery-item:first-child{height:388px}.gallery-item:nth-child(4){grid-column:span 1}
+ .hero h1{font-size:3.25rem}.hero-photo{min-height:320px}
+ .price-list li{font-size:.82rem}.float-wa{right:12px;bottom:12px}
+ .nav{padding:12px 17px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+ <nav class="nav" aria-label="Main navigation">
+  <a class="brand" href="#home">LaAnitas<small>Hair Salon · Northcliff</small></a>
+  <div class="navlinks" id="navlinks">
+   <a href="#services">Services</a><a href="#specials">Specials</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+  </div>
+  
+
+<a class="btn" href="https://booksy.com/en-za/44082_laanitas-hair-salon_hair-salons_54456_roosevelt-park" target="_blank" rel="noopener noreferrer">
+   Book Your Appointment
+</a>
+
+</a>
+
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navlinks">☰</button>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-copy">
+  <span class="eyebrow">Northcliff · Randburg · Johannesburg</span>
+  <h1>Your blonde.<br>Your beauty.<br><em>Your moment.</em></h1>
+  <p>Beautifully considered colour, luminous blonde transformations and premium extensions — all in a warm, welcoming space with Anita.</p>
+  
+<div class="hero-actions">
+  <a class="btn" href="https://booksy.com/en-za/44082_laanitas-hair-salon_hair-salons_54456_roosevelt-park" target="_blank" rel="noopener noreferrer">
+    Book Online
+  </a>
+  <a class="btn outline" href="https://wa.me/27761327117" target="_blank" rel="noopener noreferrer">
+    WhatsApp Us
+  </a>
+</div>
+
+  <div class="hero-note">BLONDE SPECIALIST · COLOUR · EXTENSIONS · CARE</div>
+ </div>
+ <div class="hero-photo" role="img" aria-label="Hair styling inspiration"></div>
+</section>
+
+<section class="section intro">
+ <div class="container intro-grid">
+  <div class="intro-image reveal" role="img" aria-label="Hair colour inspiration"></div>
+  <div class="intro-copy reveal">
+   <span class="eyebrow">Meet your stylist</span>
+   <h2>Thoughtful hair care. Beautifully you.</h2>
+   <p>At LaAnitas Hair Salon, Anita brings care, creativity and attention to detail to every appointment. From soft, dimensional highlights to bold blonde transformations, the focus is always on helping you feel confident and naturally beautiful.</p>
+   <p>Specialising in blonde transformations, highlights, colour correction, Brazilian treatments and human hair extensions.</p>
+   <div class="signature">Anita</div>
+  </div>
+ </div>
+</section>
+
+<section class="section services" id="services">
+ <div class="container">
+  <div class="section-head reveal"><span class="eyebrow">The service menu</span><h2>Find your perfect look</h2><p>Every hair journey is unique. Prices are starting prices and may vary depending on hair length, thickness and consultation.</p></div>
+  <div class="service-grid">
+   <article class="service-card reveal"><h3>Cuts &amp; Styling</h3><ul class="price-list">
+    <li><span>Cut Only</span><strong>From R375</strong></li><li><span>Wash, Cut &amp; Blow — Medium</span><strong>From R570</strong></li><li><span>Wash, Cut &amp; Blow — Long</span><strong>From R670</strong></li><li><span>Straightener / Curls</span><strong>From R100</strong></li><li><span>Toddlers / Girls Cut</span><strong>From R400</strong></li>
+   </ul></article>
+   <article class="service-card reveal"><h3>Colour &amp; Highlights</h3><ul class="price-list">
+    <li><span>Roots Colour</span><strong>From R300</strong></li><li><span>Root Bleach</span><strong>From R550</strong></li><li><span>Colour — Long</span><strong>From R850</strong></li><li><span>Add Cut to Colour Services</span><strong>From R250</strong></li><li><span>Low Lights</span><strong>From R450</strong></li><li><span>Full On Blond</span><strong>From R1,000</strong></li><li><span>½ Highlights Short &amp; Toner</span><strong>From R1,080</strong></li><li><span>½ Highlights Medium &amp; Toner</span><strong>From R1,340</strong></li><li><span>½ Highlights Long &amp; Toner</span><strong>From R1,650</strong></li><li><span>Highlights Medium &amp; Toner</span><strong>From R1,690</strong></li><li><span>Highlights Long &amp; Toner</span><strong>From R2,000</strong></li>
+   </ul></article>
+   <article class="service-card reveal"><h3>Treatments</h3><ul class="price-list">
+    <li><span>Brazilian — Long</span><strong>From R1,550</strong></li><li><span>Brazilian — Medium</span><strong>Enquire</strong></li>
+   </ul><p class="note">Ask Anita which treatment is best suited to your hair.</p></article>
+   <article class="service-card reveal"><h3>Hair Extensions</h3><ul class="price-list">
+    <li><span>European Remy Human Hair</span><strong>From R6,000</strong></li><li><span>Premium Virgin Hair 45cm 100g</span><strong>From R9,000</strong></li><li><span>Premium Virgin Hair 50cm 100g</span><strong>From R10,000</strong></li><li><span>Butterfly Weft Installation</span><strong>From R1,550</strong></li><li><span>Butterfly Weft Clean, Wash &amp; Treatment</span><strong>From R1,400</strong></li><li><span>Butterfly Weft Removal</span><strong>From R1,300</strong></li><li><span>Extensions Tapes Installation</span><strong>From R1,450</strong></li><li><span>Extensions Tapes Rebond</span><strong>From R850</strong></li><li><span>Extensions Tapes Wash, Treatment &amp; Clean</span><strong>From R1,200</strong></li><li><span>Tapes Removal, Clean &amp; Reinstall</span><strong>From R1,800</strong></li>
+   </ul><p class="note">Extension orders can take up to approximately 7 working days.</p></article>
+   <article class="service-card reveal"><h3>Bridal &amp; Wedding</h3><ul class="price-list">
+    <li><span>Bride Trial Style</span><strong>From R500</strong></li><li><span>Bride Style</span><strong>From R680</strong></li><li><span>Bridesmaids Style</span><strong>From R550</strong></li><li><span>36km Wedding Transport Fee</span><strong>From R600</strong></li>
+   </ul></article>
+   <article class="service-card reveal"><h3>Additional Beauty Services</h3><ul class="price-list">
+    <li><span>Acrylic Nails</span><strong>Enquire</strong></li><li><span>Brow Lamination &amp; Shaping</span><strong>Enquire</strong></li><li><span>Eyebrow Beautification</span><strong>Enquire</strong></li><li><span>Permanent Makeup</span><strong>Enquire</strong></li><li><span>Shampoo, Conditioning &amp; Blow Dry</span><strong>Enquire</strong></li>
+   </ul></article>
+  </div>
+  <p class="note" style="text-align:center;margin-top:22px">All prices are in South African Rand (ZAR). Please confirm your final quote when booking.</p>
+ </div>
+</section>
+
+<section class="section specials" id="specials">
+ <div class="container">
+  <div class="section-head reveal"><span class="eyebrow">A little something special</span><h2>Salon specials</h2><p>Enjoy a fresh new look with these limited-slot package offers.</p></div>
+  <div class="special-grid">
+   <article class="special-card reveal"><h3>Root Colour &amp; Blowave</h3><div class="price">R550</div><p>A refreshed root colour finished with a beautiful blowave.</p><span class="limited">Limited slots available</span></article>
+   <article class="special-card reveal"><h3>15 Foils &amp; Blowave</h3><div class="price">R850</div><p>Add brightness and dimension with 15 foils and a blowave.</p><span class="limited">Limited slots available</span></article>
+   <article class="special-card reveal"><h3>Full Colour, Treatment, Cut &amp; Blowave — Medium</h3><div class="price">R1,400</div><p>A complete refresh with colour, treatment, cut and blowave.</p><span class="limited">Limited slots available</span></article>
+  </div>
+  <div style="text-align:center;margin-top:34px"><a class="btn" href="https://booksy.com/en-za/44082_laanitas-hair-salon_hair-salons_54456_roosevelt-park" target="_blank" rel="noopener noreferrer">Book a Special</a></div>
+</section>
+
+<section class="section gallery" id="gallery">
+ <div class="container">
+  <div class="section-head reveal"><span class="eyebrow">The inspiration</span><h2>Beautiful hair, beautiful confidence</h2><p>A little inspiration for your next salon visit. Ask Anita about the look that suits you.</p></div>
+  <div class="gallery-grid">
+   <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Blonde hair styling inspiration" loading="lazy"></div>
+   
+
+<div class="gallery-item reveal">
+  <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=85"
+       alt="Salon hair transformation inspiration" loading="lazy">
+  <p class="gallery-caption">Hair Transformations</p>
+</div>
+
+<div class="gallery-item reveal">
+  <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=900&q=85"
+       alt="Long glossy hair inspiration" loading="lazy">
+  <p class="gallery-caption">Long Glossy Hair</p>
+</div>
+
+<div class="gallery-item reveal">
+  <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=85"
+       alt="Beautiful professional salon hairstyle" loading="lazy">
+  <p class="gallery-caption">Beautiful Hair Styling</p>
+</div><div class="gallery-item reveal">
+  <img src="https://images.unsplash.com/photo-1664293282001-0363011a3cc9?auto=format&fit=crop&w=900&q=85"
+       alt="Natural curly hairstyle inspiration" loading="lazy">
+  <p class="gallery-caption">Natural Curly Hair</p>
+</div>
+
+<div class="gallery-item reveal">
+  <img src="https://images.unsplash.com/photo-1645736279976-59f8fd22720c?auto=format&fit=crop&w=900&q=85"
+       alt="Long hair inspiration" loading="lazy">
+  <p class="gallery-caption">Long Hair Inspiration</p>
+</div>
+
+</div>
+<p class="note" style="text-align:center;margin-top:18px">
+  Gallery images are inspiration placeholders and can be replaced with LaAnitas client transformations.
+</p>
+</div>
+
+  <p class="note" style="text-align:center;margin-top:18px">Gallery images are inspiration placeholders and can be replaced with LaAnitas client transformations.</p>
+ </div>
+</section>
+
+<section class="section reviews" id="reviews">
+ <div class="container">
+  <div class="section-head reveal"><span class="eyebrow">Kind words</span><h2>Love shared by clients</h2><p>Client experiences shared about Anita and the salon.</p></div>
+  <div class="rating reveal"><div class="stars" aria-label="Five stars">★★★★★</div><strong>4.7 / 5</strong><span>Google rating · 15 reviews</span></div>
+  <div class="review-grid">
+   <article class="review reveal"><div class="stars">★★★★★</div><p>“After years of unsuccessful blonde transformations at other salons, Anita finally gave me the blonde I've always wanted. She listened, took her time, and delivered incredible results in just one session. If you're looking for a hairdresser who truly delivers on her promises, Anita is the one.”</p><strong>Shaylee Marr</strong><small>Client review</small></article>
+   <article class="review reveal"><div class="stars">★★★★★</div><p>“I honestly can’t recommend Anita enough! I went to Anita after doing my hair at home and unfortunately it didn’t turn out the way I wanted. I was honestly so worried about the colour and condition of my hair, but Anita fixed it completely.”</p><strong>Angelique Vassen</strong><small>Client review</small></article>
+   <article class="review reveal"><div class="stars">★★★★★</div><p>“Super happy with what Anita accomplished with my hair! 'Blondest' that I've ever been and excellent service with a smile!”</p><strong>Jo Groenewald</strong><small>Client review</small></article>
+   <article class="review reveal"><div class="stars">★★★★★</div><p>“Anita completely transformed my hair to exactly what I was hoping for...”</p><strong>Elizabeth Wolmarans</strong><small>Client review</small></article>
+   <article class="review reveal"><div class="stars">★★★★★</div><p>“Very impressed - friendly, great service &amp; very very good prices. Thanks Anita.”</p><strong>Nicole Retief</strong><small>Client review</small></article>
+   <article class="review reveal"><div class="stars">★★★★★</div><p>“I loveee my hair thank you Anita you are the best will never go anywhere else.”</p><strong>Andria Oberholzer</strong><small>Client review</small></article>
+   <article class="review reveal"><div class="stars">★★★★★</div><p>“Great shampoo, conditioning, blow dry and hairstyling, in a relaxing atmosphere.”</p><strong>Tarren Bolton</strong><small>Client review</small></article>
+  </div>
+ </div>
+</section>
+
+<section class="info-strip">
+ <div class="info-grid">
+  <div class="info-item"><div class="ico">♡</div><h3>Appointments &amp; Walk-ins</h3><p>Appointments recommended. Walk-ins accepted.</p></div>
+  <div class="info-item"><div class="ico">☕</div><h3>A warm welcome</h3><p>Complimentary beverages available.</p></div>
+  <div class="info-item"><div class="ico">⌖</div><h3>Comfort &amp; Parking</h3><p>Free parking, restroom on-site, kid-friendly.</p></div>
+  <div class="info-item"><div class="ico">✧</div><h3>Easy Payments</h3><p>Credit, debit &amp; NFC mobile payments.</p></div>
+ </div>
+</section>
+
+<section class="section contact" id="contact">
+ <div class="container">
+  <div class="section-head reveal"><span class="eyebrow">Come visit us</span><h2>Your next hair day starts here</h2><p>We look forward to welcoming you to LaAnitas Hair Salon.</p></div>
+  <div class="contact-grid">
+   <div class="reveal">
+    <h3>Find the salon</h3>
+    <p><strong>LaAnitas Hair Salon</strong></p>
+    <p>Inside Hairtology, Centre, Fir Dr,<br>Northcliff, Randburg, Johannesburg, 2195,<br>South Africa.</p>
+    <p>Phone: <a class="text-link" href="tel:+27761327117">076 132 7117</a></p>
+    <p>WhatsApp: <a class="text-link" href="https://wa.me/27761327117" target="_blank" rel="noopener noreferrer">Chat with Anita</a></p>
+    <p>Bookings: <a class="text-link" href="https://booksy.com/en-za/44082_laanitas-hair-salon_hair-salons_54456_roosevelt-park" target="_blank" rel="noopener noreferrer">Book online with Booksy</a></p>
+    <div class="contact-actions"><a class="btn" href="https://booksy.com/en-za/44082_laanitas-hair-salon_hair-salons_54456_roosevelt-park" target="_blank" rel="noopener noreferrer">Book Appointment</a><a class="btn outline" href="https://wa.me/27761327117" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+    <p><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Inside+Hairtology%2C+Centre%2C+Fir+Dr%2C+Northcliff%2C+Randburg%2C+Johannesburg%2C+2195%2C+South+Africa" target="_blank" rel="noopener noreferrer">Get directions ↗</a></p>
+   </div>
+   <div class="reveal">
+    <h3>Opening hours</h3>
+    <table class="hours">
+     <tbody>
+      <tr><td>Monday</td><td>08:00 – 18:00</td></tr>
+      <tr><td>Tuesday</td><td>08:00 – 18:00</td></tr>
+      <tr><td>Wednesday</td><td>08:00 – 19:00</td></tr>
+      <tr><td>Thursday</td><td>08:00 – 18:00</td></tr>
+      <tr><td>Friday</td><td>08:00 – 18:00</td></tr>
+      <tr><td>Saturday</td><td>08:00 – 18:00</td></tr>
+      <tr><td>Sunday</td><td>Please enquire</td></tr>
+     </tbody>
+    </table>
+    <p class="note">Please confirm current availability and opening hours when booking.</p>
+    <iframe class="map" title="LaAnitas Hair Salon map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Inside%20Hairtology%2C%20Centre%2C%20Fir%20Dr%2C%20Northcliff%2C%20Randburg%2C%20Johannesburg%2C%202195%2C%20South%20Africa&amp;output=embed" allowfullscreen></iframe>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="brand">LaAnitas<small>Hair Salon · Northcliff</small></div>
+ <p>Beautiful hair. Thoughtful care. Confidence that shines.</p>
+ <p>© <span id="year"></span> LaAnitas Hair Salon. All rights reserved.</p>
+</footer>
+<a class="float-wa" href="https://wa.me/27761327117" target="_blank" rel="noopener noreferrer" aria-label="Chat with LaAnitas on WhatsApp">✆ WhatsApp</a>
+
+<script>
+(function(){
+ const menuToggle=document.getElementById('menuToggle');
+ const navlinks=document.getElementById('navlinks');
+
+ if(menuToggle && navlinks){
+  menuToggle.addEventListener('click',function(){
+   const opened=navlinks.classList.toggle('open');
+   menuToggle.setAttribute('aria-expanded',String(opened));
+   menuToggle.setAttribute('aria-label',opened?'Close navigation':'Open navigation');
+   menuToggle.textContent=opened?'×':'☰';
+  });
+
+  navlinks.querySelectorAll('a').forEach(function(link){
+   link.addEventListener('click',function(){
+    navlinks.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded','false');
+    menuToggle.setAttribute('aria-label','Open navigation');
+    menuToggle.textContent='☰';
+   });
+  });
+ }
+
+ const year=document.getElementById('year');
+ if(year) year.textContent=new Date().getFullYear();
+
+ const revealItems=document.querySelectorAll('.reveal');
+ if('IntersectionObserver' in window){
+  const revealObserver=new IntersectionObserver(function(entries,observer){
+   entries.forEach(function(entry){
+    if(entry.isIntersecting){
+     entry.target.classList.add('visible');
+     observer.unobserve(entry.target);
+    }
+   });
+  },{threshold:0.12});
+  revealItems.forEach(function(item){revealObserver.observe(item);});
+ }else{
+  revealItems.forEach(function(item){item.classList.add('visible');});
+ }
+})();
+</script>
+</body>
+</html>
